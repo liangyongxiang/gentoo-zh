@@ -1500,6 +1500,13 @@ use_latest_release = true
 prefix = "v"
 autobump = true
 
+["dev-util/omnilogue-bin"]
+source = "github"
+github = "jhlee0409/omnilogue"
+use_latest_release = true
+prefix = "v"
+github_account = ["liangyongxiang"]
+
 ["dev-util/openchamber-bin"]
 source = "github"
 github = "openchamber/openchamber"
