@@ -539,6 +539,13 @@ github_account = ["liangyongxiang", "gouwazi"]
 # live package only
 #["app-i18n/rime-ice"]
 
+["app-i18n/vocotype"]
+source = "github"
+github = "LeonardNJU/VocoType-linux"
+use_latest_release = true
+prefix = "v"
+github_account = "liangyongxiang"
+
 ["app-i18n/zh-autoconvert"]
 source = "debianpkg"
 debianpkg = "zh-autoconvert"
